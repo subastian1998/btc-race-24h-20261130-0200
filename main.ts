@@ -108,7 +108,7 @@ await runBars({
     if (bar === undefined) return [];
     const close = BigInt(bar.c);
     closes.push(close);
-    if (closes.length > LOOKBACK_BARS + 1) closes.shift();
+    if (closes.length > LOOKBACK_BARS) closes.shift();
 
     if (state.warmingUp) return [];
 
